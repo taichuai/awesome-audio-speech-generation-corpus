@@ -64,6 +64,7 @@ Each entry distinguishes real-recorded audio, synthetic speech, annotation-only 
 ### Synthetic Multi-speaker and Interactive Dialogue
 
 - MultiTalkPT / MultiTalkFT [[`Pre-training data`](https://huggingface.co/datasets/MultiTalk/MultiTalkPT)] [[`Fine-tuning data`](https://huggingface.co/datasets/MultiTalk/MultiTalkFT)] [[`Paper`](https://arxiv.org/abs/2609.36903)]. Approximately 57.6K hours of synthetic English-Chinese full-duplex dialogue, supporting long-form and multi-party interactions with controllable overlaps, backchannels, interruptions, and turn-taking.
+- AICC Bench [[`Dataset`](https://huggingface.co/datasets/sungguk/aicc-bench)] [[`Paper`](https://arxiv.org/abs/2612.30293)]. Approximately 42.94 hours of synthetic English caller speech across 10,332 scripted calls. The release provides caller turns for interactive replay, with training, timing calibration and test splits under custom non-commercial research terms.
 
 ### Paralinguistic and Controllability Benchmarks
 
